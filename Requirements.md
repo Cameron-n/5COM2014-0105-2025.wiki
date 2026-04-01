@@ -53,32 +53,62 @@ A preliminary testing plan will involve writing the code for each class/file, un
 - Test scripts for the software
 - Video (5-7 mins) demonstrating the software
 
-## Requirements specification
+The purpose of the software is to allow F@irView to automate their talk submission and scheduling process.
 
-### Overview
+## Requirements specification
 
 ### Assumptions, constraints, and dependencies
 The word 'Affiliation' was mentioned in the brief. This is meant to be the company or group they work for. Its purpose in including it appears to be to stop reviewers reviewing applicants with the same affiliation, to prevent bias. It is assumed each user has only one affiliation.
 
-Users have no way of being uniquely identified based on the provided information. We propose that... 
+Users have no way of being uniquely identified based on the provided information. We propose that...
+
+It is mentioned that the 'expert reviewers' are 'registered'. However, it is also mentioned that 'all the other kinds of users can register themselves' (apart from the conference manager). Therefore, we assume that reviewers require a private code to register as a reviewer, supplied by the conference manager.
+
+In the edge case that there are not enough applicants to require a ranking...
+
+In the edge case that there are not enough reviewers who are unaffiliated...
+
+Since we are creating the software end-to-end, there are few if any dependencies.
 
 ### Scope
+Our goal is the creation of a software product for user registering, talk submission, review submission, and talk scheduling. We will include a basic GUI to assist in this.
+
+Aside from some test data, we are not involved in the supply of data to the system. All data is user submitted.
+
+We are not responsible for the hosting or ongoing maintenance of the software.
 
 ### Functional requirements
+- A simple GUI
+- A way for applicants to submit their talk information, title, name, and affiliation
+- A way for reviewers to submit their review scores and feedback
+- Automatic talk scheduling
+- Automatic talk feedback creation
+- Automatic assignment of talks to reviewers
+- Automatic close of submissions on deadline
+- User registration for applicants, reviewers, and the manager
+- Manager ability to input number of slots and submission deadline
 
 ### Non-functional requirements
+- Security and privacy via Applicant, Reviewer, and Manager account types. (And Admin?)
+- Backups and high availability (may not be needed?)
+- Good UI/UX design
 
 ### Development strategy
+The team will use an Agile development strategy due to this being a popular and modern method of software development. Due to the small team size, modest scope, a short time-scale, more restrictive methods, such as Test Driven Development, may hinder the speed and flexibility of the project. Since the project is fairly straightforward, the team can work on different parts in parallel with minimal effort required to fix items should problems arise.
 
 ### Testing strategy
+- ...
 
 ### Release strategy
+- ... (might not do release strategy?)
 
 ### Maintenance strategy
+- ... (might not do maintenance?)
 
 ### Models (diagrams)
+Diagrams, using the Unified Modelling Language (UML) will be supplied at a high-level as use-case diagrams. Then, class diagrams will be created for the integration between the software classes. This will materialize in the design phase. An ERD will also be supplied for the database design.
 
 ### Research
-
+Could do some research on existing systems?
 
 
