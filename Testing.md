@@ -2,33 +2,47 @@
 
 User registration tests
 
-<img width="466" height="276" alt="image" src="https://github.com/user-attachments/assets/71945065-99cf-470f-a50d-2b897aa585e7" />
+<img width="535" height="185" alt="image" src="https://github.com/user-attachments/assets/40ae9eae-0e9d-4f0c-a5c2-9ad971a04c2e" />
 
 
 Talk submission 
 
-<img width="498" height="248" alt="image" src="https://github.com/user-attachments/assets/dbc76d9f-3852-4031-b1af-2f6a2648e681" />
+<img width="493" height="201" alt="image" src="https://github.com/user-attachments/assets/2bb4ebd5-340f-4fda-99c0-4ad8f6d963ba" />
 
 
 Allocation tests
 
-<img width="474" height="309" alt="image" src="https://github.com/user-attachments/assets/867d90c4-bd65-453e-ba4c-11d029512d50" />
+<img width="516" height="200" alt="image" src="https://github.com/user-attachments/assets/fe372ff1-3d03-4777-9ae8-c97744e94ff6" />
 
 
 Review tests
 
-<img width="503" height="196" alt="image" src="https://github.com/user-attachments/assets/00e564e0-7075-4572-905f-4d01ad65f4c9" />
+<img width="503" height="155" alt="image" src="https://github.com/user-attachments/assets/7b1045ff-9076-404b-afec-00bdbf42e616" />
+
+Ranking tests
+<img width="463" height="172" alt="image" src="https://github.com/user-attachments/assets/6fa91ebd-ec79-4998-b1d4-96c7dad019d0" />
 
 
 Feedback tests
 
-<img width="468" height="210" alt="image" src="https://github.com/user-attachments/assets/3dee8896-d7f0-4892-8217-46acd20b50d4" />
+<img width="482" height="189" alt="image" src="https://github.com/user-attachments/assets/aebba808-fd93-44ef-ac23-12db3c3818e4" />
 
 
 System/ integration tests
 
-<img width="477" height="197" alt="image" src="https://github.com/user-attachments/assets/d1d88a22-e58f-4c0f-81bf-ae9994ca15f9" />
+<img width="529" height="176" alt="image" src="https://github.com/user-attachments/assets/9be8d410-2398-4de5-9da5-1a776904762c" />
 
+
+Results
+<img width="1265" height="738" alt="image" src="https://github.com/user-attachments/assets/c176cabe-f13c-4de2-92b0-5a9cf8cc1eda" />
+
+The system was tested using JUnit unit testing framework, which us to automatically verify individual functions within the Fairview conference system.
+
+The test cases were based on both valid and invalid data entries to ensure the system behaved correctly under normal operation and handled error conditions as expected. Each test case was evaluated using pass/fail rather than printing outputs, so that results could be determined as P/F based on expected behavior.
+
+Most Test cases passed successfully which confirmed that the system correctly enforced input validations, business rules and workflow constraints. However, one area of concern was identified where the system allows creation of TalkSubmission with a null applicant, indicating a missing validation check.
+
+Overall, the system shows the correct functionality meeting most requirements. The use of JUnit testing ensured reliable and repeatable verification of system behavior. The issue with Unit test 14 provides room for future improvement with input validation.
 
 
 
