@@ -15,3 +15,12 @@ This diagram helps to clearly define system functionality from a user perspectiv
 ### ERD
 
 <img width="523" height="538" alt="f@irviewerd" src="https://github.com/user-attachments/assets/9d054656-0f52-449b-a837-fc0b9ea93c52" />
+
+The ERD shows the structure of the system by showing the key entities and their relationships. The main entities include User, TalkSubmission and Review.
+
+Each Applicant can submit multiple talk submissions, while each talk is associated with one applicant. Each talk is reviewed by up to two reviewers, and each review is linked to both a reviewer and a talk. This shows a many to many relationship between reviewers and talks, resolved through the Review entity.
+
+The ERD ensures that data is organised correctly and supports the systems functionality, such as submission management, reviewer allocation, and feedback generation, while maintaining data integrity and reducing redundancy.  
+
+
+These diagrams provided a clear start for both the system design and implementation, ensuring consistency between the requirements and the overall system.
