@@ -1,4 +1,18 @@
-# Testing
+## Compiling
+
+Since our project is not using a build tool (Maven/Gradle), we have to manually compile the tests and their dependencies using a standalone version of JUnit 5:
+
+```console
+javac -cp .\lib\junit-platform-console-standalone-1.13.0-M3.jar  -d out src/FairviewJUnitTests.java src/fairview/users/*.java src/fairview/talks/*.java src/fairview/system/*.java
+```
+
+And run the tests from the command line as follows:
+
+```console
+java -jar .\lib\junit-platform-console-standalone-1.13.0-M3.jar --class-path out --scan-class-path 
+```
+
+## Tests
 
 User registration tests
 
@@ -34,7 +48,7 @@ System/ integration tests
 <img width="529" height="176" alt="image" src="https://github.com/user-attachments/assets/9be8d410-2398-4de5-9da5-1a776904762c" />
 
 
-Results
+## Results
 <img width="1265" height="738" alt="image" src="https://github.com/user-attachments/assets/c176cabe-f13c-4de2-92b0-5a9cf8cc1eda" />
 
 The system was tested using JUnit unit testing framework, which us to automatically verify individual functions within the Fairview conference system.
