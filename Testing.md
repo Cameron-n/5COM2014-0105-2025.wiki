@@ -61,5 +61,10 @@ Overall, the system shows the correct functionality meeting most requirements. T
 
 
 
+### Unit Test 14 Fix
 
+After further investigation, it was identified that the Unit test 14 expected an exception when creating a TalkSubmission with a null applicant, but the constructor did not throw anything. This was amended through adding a null check in the TalkSubmission constructor to make TC14 pass.
 
+All 20 tests pass as seen below. 
+
+<img width="378" height="749" alt="image" src="https://github.com/user-attachments/assets/cf909583-8fa3-4684-aab0-0c654159ac49" />
