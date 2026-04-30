@@ -114,10 +114,3 @@ Code will be divided into classes and files. Each class or file (likely equivale
 
 ### Models (diagrams)
 Diagrams, using the Unified Modelling Language (UML) will be supplied at a high-level as use-case diagrams. Then, class diagrams will be created for the integration between the software classes. This will materialize in the design phase. An ERD will also be supplied for the database design.
-
-### Research
-```diff
-- Could do some research on existing systems???
-```
-
-
